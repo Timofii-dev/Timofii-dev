@@ -2,7 +2,7 @@
 
 Beginner Web Developer
 
-Currently learning and building projects with TypeScript, JavaScript and React.
+Currently building projects with TypeScript, JavaScript and React.
 Interested in modern web development, UI/UX and creating useful web apps.
 
 ## Tech Stack
@@ -12,6 +12,7 @@ Interested in modern web development, UI/UX and creating useful web apps.
 * React
 * HTML / CSS
 * Git / GitHub
+* Vue
 
 🚀 Always learning and improving
 
