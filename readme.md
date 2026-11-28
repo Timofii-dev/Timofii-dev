@@ -9,7 +9,7 @@ Interested in modern web development, UI/UX and creating useful web apps.
 
 * **Frontend:** TypeScript, JavaScript (ES6+), React, Vue 3, HTML5, CSS3, SCSS, Tailwind CSS
 * **State & Data:** Zustand, Pinia, React Hook Form, VeeValidate, Axios, REST API
-* **Backend & DB:** Node.js (basic), MySQL, SQL
+* **Backend & DB:** Node.js, MySQL, SQL
 * **Tools:** Git / GitHub, Vite, Figma, Vitest, Claude Code
 
 ## Contact
