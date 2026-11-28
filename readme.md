@@ -1,19 +1,17 @@
 # Hi, I'm Timofii 👋
 
-Beginner Web Developer
+Junior Frontend Developer
 
-Currently building projects with TypeScript, JavaScript and React.
+Currently building projects with TypeScript, JavaScript, React and Vue.  
 Interested in modern web development, UI/UX and creating useful web apps.
 
 ## Tech Stack
 
-* TypeScript
-* JavaScript
-* React
-* HTML / CSS
-* Git / GitHub
-* Vue
+* **Frontend:** TypeScript, JavaScript (ES6+), React, Vue 3, HTML5, CSS3, SCSS, Tailwind CSS
+* **State & Data:** Zustand, Pinia, React Hook Form, VeeValidate, Axios, REST API
+* **Backend & DB:** Node.js (basic), MySQL, SQL
+* **Tools:** Git / GitHub, Vite, Figma, Vitest, Claude Code
 
-🚀 Always learning and improving
+## Contact
 
-* 📫 How to reach me timofiiyakovliev@gmail.com
+📫 timofiiyakovliev@gmail.com
