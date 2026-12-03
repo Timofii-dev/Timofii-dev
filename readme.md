@@ -1,6 +1,6 @@
 # Hi, I'm Timofii 👋
 
-Junior Frontend Developer
+ Frontend Developer
 
 Currently building projects with TypeScript, JavaScript, React and Vue.  
 Interested in modern web development, UI/UX and creating useful web apps.
